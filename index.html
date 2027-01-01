@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECG Study</title>
+<meta name="claude:search" content="An ECG revision site with a live rhythm monitor you can play with, rounds of multiple-choice questions on real textbook tracings, a swipe true-or-false game, a 90-second sprint, flashcards, lessons and a zoomable tracing library. White and blue, with a beating pulse that speeds up as you answer correctly. Also called an ECG quiz, EKG trainer or arrhythmia practice app.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <button class="brand" id="brand" type="button"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="heart" d="M16 28C6 20 3 15 3 10.5 3 6.5 6 4 9.300 4c2.700 0 5 1.5 6.700 4 1.700-2.5 4-4 6.700-4C26 4 29 6.5 29 10.5 29 15 26 20 16 28z"/><path class="beat" d="M5 15h6l2-5 4 10 2.5-5H27"/></svg><b>ECG Study</b></button>
+  <nav id="nav" aria-label="Sections"></nav>
+  <div class="vital" title="Your pulse: it speeds up with every correct answer in a row"><i class="pip" id="pip"></i><b id="bpm">64</b><span>bpm</span></div>
+</header>
+<main id="view"><p class="lede">Loading the tracings and questions…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<dialog id="dlg"></dialog>
+<script src="data.js"></script>
+<script src="sim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
